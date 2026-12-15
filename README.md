@@ -97,6 +97,6 @@ Sistem dirancang dengan **12 kebutuhan fungsional** yang dipetakan secara sinkro
 
 ## 🛠️ Tools yang Digunakan
 
-- **Draw.io ** — Pemodelan diagram 
+- **Draw.io** — Pemodelan diagram 
 - **Visual Studio Code** — Penyusunan dokumentasi Markdown dan kode diagram
 - **Git & GitHub** — Manajemen versi dan penyimpanan repositori proyek
